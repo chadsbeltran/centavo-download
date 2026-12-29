@@ -13,3 +13,5 @@ Centavo is a private app. You can only sign in if your group's owner has added y
 ## Previous version
 
 There is none yet. When a new version comes out, the one before it stays here as `Centavo-previous.apk`.
+
+Android doesn't install an older version over a newer one. To go back, first let Centavo send all your entries, then remove it and install the previous version.
